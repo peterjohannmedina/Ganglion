@@ -10,13 +10,13 @@ Ganglion also lets you train LoRA adapters to fine-tune open-weight models on yo
 
 ## Release status
 
-This repository is being prepared for launch. Public installer downloads and source builds are not available here yet.
+This repository is being prepared for launch. The downloads below are earlier platform test builds, not builds of the current source candidate. Public downloads are not available yet. Private links require access to the release repository.
 
-| Platform | Status |
-| --- | --- |
-| Windows x64 | Installer tested privately. |
-| Ubuntu x64 | Local inference and Monitor metrics verified privately. |
-| macOS Apple Silicon | Test build verified privately; public distribution still needs signing and notarization. |
+| Platform | Test build | Download |
+| --- | --- | --- |
+| Windows x64 | 0.1.13 MSI, tested privately | [Installer and SHA-256 (private draft)](https://github.com/peterjohannmedina/Ganglion-Internal/releases/tag/untagged-9080254309e5092564d4) |
+| Ubuntu x64 | 0.1.13; live inference and Monitor metrics verified privately | No installer download is published yet. |
+| macOS Apple Silicon | 0.1.13 build 26; private preview, not notarized | [App ZIP and SHA-256 (private pre-release)](https://github.com/peterjohannmedina/Ganglion-Internal/releases/tag/v0.1.13-macos-build26) |
 
 ## Features
 
@@ -42,11 +42,11 @@ Watch inference as it happens. See when an engine is processing the prompt or ge
 
 ## Getting started
 
-1. Once packages are available, open [Releases](../../releases) and choose your OS. Verify the package against its SHA-256 checksum before installing.
+1. Choose your OS from [Release status](#release-status). Verify the downloaded package against its SHA-256 checksum before installing.
 2. Install a compatible inference engine and download a model it supports before launching Ganglion.
 3. Launch Ganglion Monitor and open **Ops**. Confirm it’s connected to your local gateway. The default address is `127.0.0.1:18471`.
 4. Load a supported model and send a short request. Watch the **Inference** card for live metrics.
 
 ## Project and licenses
 
-The runtime uses Apache-2.0, and Ganglion Monitor uses MIT and preserves attribution to WRCX/SidebarMonitor. License files and component-specific third-party notices will accompany the reviewed source. This staging snapshot contains documentation and screenshots, not application code.
+Project licensing is pending confirmation. Existing third-party notices and attributions are preserved; this private snapshot is not a public release.
