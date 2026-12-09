@@ -8,6 +8,12 @@ Ganglion isn’t an inference engine. It’s the harness that coordinates the en
 
 Ganglion also lets you train LoRA adapters to fine-tune open-weight models on your own infrastructure. Run the workflow locally so your training data stays on premises.
 
+## Current State of the Project
+
+If you’re reading this, you’ve been invited to help shape Ganglion. Your work with LoRA adapters or your experience building in AI can help us decide what to build next. Thank you for taking a look.
+
+Ganglion is in a private preview. We’re looking for feedback on setup and everyday use, and we plan to publish the source after licensing and cross-platform verification are complete. No install is needed to give us a first impression: what’s clear, what’s missing, and what would you try first?
+
 ## Release status
 
 This repository is being prepared for launch. The downloads below are earlier platform test builds, not builds of the current source candidate. Public downloads are not available yet. Private links require access to the release repository.
