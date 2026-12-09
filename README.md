@@ -12,17 +12,19 @@ Ganglion also lets you train LoRA adapters to fine-tune open-weight models on yo
 
 If you’re reading this, you’ve been invited to help shape Ganglion. Your work with LoRA adapters or your experience building in AI can help us decide what to build next. Thank you for taking a look.
 
-Ganglion is in a private preview. We’re looking for feedback on setup and everyday use, and we plan to publish the source after licensing and cross-platform verification are complete. No install is needed to give us a first impression: what’s clear, what’s missing, and what would you try first?
+Ganglion is in a private **binary preview**. The full project source is not included. We’re looking for feedback on setup and everyday use, and we plan to publish the source after licensing and cross-platform verification are complete. No install is needed to give us a first impression: what’s clear, what’s missing, and what would you try first?
 
 ## Release status
 
-This repository is being prepared for launch. The downloads below are earlier platform test builds, not builds of the current source candidate. Public downloads are not available yet. Private links require access to the release repository.
+This private [binary preview](https://github.com/peterjohannmedina/Ganglion/tree/release/binary-preview) contains earlier platform test builds, not builds of the unified source candidate.
 
-| Platform | Test build | Download or source |
-| --- | --- | --- |
-| Windows x64 | 0.1.13 MSI, tested privately | [Installer and SHA-256 (private draft)](https://github.com/peterjohannmedina/Ganglion-Internal/releases/tag/untagged-9080254309e5092564d4) |
-| Ubuntu x64 | 0.1.13; live inference and Monitor metrics verified privately | [Ubuntu 0.1.13 source and install scripts (private)](https://github.com/peterjohannmedina/Ganglion-Internal/tree/release/ubuntu-0.1.13). No prebuilt installer on GitHub. |
-| macOS Apple Silicon | 0.1.13 build 26; private preview, not notarized | [App ZIP and SHA-256 (private pre-release)](https://github.com/peterjohannmedina/Ganglion-Internal/releases/tag/v0.1.13-macos-build26) |
+| Platform | Download |
+| --- | --- |
+| Windows x64 | [0.1.13 MSI](https://github.com/peterjohannmedina/Ganglion/blob/release/binary-preview/windows/Ganglion-0.1.13-win-x64.msi) |
+| Ubuntu x64 | Binary installer pending. |
+| macOS Apple Silicon | [0.1.13 build 26 Monitor ZIP](https://github.com/peterjohannmedina/Ganglion/blob/release/binary-preview/macos/Ganglion-Monitor-0.1.13-build26-arm64.zip) (not notarized) |
+
+[SHA-256 checksums](https://github.com/peterjohannmedina/Ganglion/blob/release/binary-preview/SHA256SUMS)
 
 ## Features
 
