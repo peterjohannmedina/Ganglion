@@ -12,10 +12,10 @@ Ganglion also lets you train LoRA adapters to fine-tune open-weight models on yo
 
 This repository is being prepared for launch. The downloads below are earlier platform test builds, not builds of the current source candidate. Public downloads are not available yet. Private links require access to the release repository.
 
-| Platform | Test build | Download |
+| Platform | Test build | Download or source |
 | --- | --- | --- |
 | Windows x64 | 0.1.13 MSI, tested privately | [Installer and SHA-256 (private draft)](https://github.com/peterjohannmedina/Ganglion-Internal/releases/tag/untagged-9080254309e5092564d4) |
-| Ubuntu x64 | 0.1.13; live inference and Monitor metrics verified privately | No installer download is published yet. |
+| Ubuntu x64 | 0.1.13; live inference and Monitor metrics verified privately | [Ubuntu 0.1.13 source and install scripts (private)](https://github.com/peterjohannmedina/Ganglion-Internal/tree/release/ubuntu-0.1.13). No prebuilt installer on GitHub. |
 | macOS Apple Silicon | 0.1.13 build 26; private preview, not notarized | [App ZIP and SHA-256 (private pre-release)](https://github.com/peterjohannmedina/Ganglion-Internal/releases/tag/v0.1.13-macos-build26) |
 
 ## Features
