@@ -12,7 +12,7 @@ Ganglion also lets you train LoRA adapters to fine-tune open-weight models on yo
 
 If you’re reading this, you’ve been invited to help shape Ganglion. Your work with LoRA adapters or your experience building in AI can help us decide what to build next. Thank you for taking a look.
 
-Ganglion is in a private **binary preview**. The full project source is not included. We’re looking for feedback on setup and everyday use, and we plan to publish the source after licensing and cross-platform verification are complete. No install is needed to give us a first impression: what’s clear, what’s missing, and what would you try first?
+Ganglion is in a private **binary preview**. The full project source is not included. We’re looking for feedback on setup and everyday use, and we plan to publish the source after licensing and cross-platform verification are complete. [Download the preview for your operating system](https://github.com/peterjohannmedina/Ganglion/releases/tag/v0.1.13-binary-preview), install Ganglion, and try it with your local model and inference engine. Then [open an issue](https://github.com/peterjohannmedina/Ganglion/issues/new) with your OS, Ganglion build, what you tried, and what worked or got in the way. If setup stops you before you can run inference, tell us where you got stuck.
 
 ## Release status
 
