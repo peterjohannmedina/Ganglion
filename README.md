@@ -21,10 +21,10 @@ This private [binary preview](https://github.com/peterjohannmedina/Ganglion/tree
 | Platform | Download |
 | --- | --- |
 | Windows x64 | [0.1.13 MSI](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.13-binary-preview/Ganglion-0.1.13-win-x64.msi) |
-| Ubuntu x64 | [0.1.13 tarball](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.13-binary-preview/Ganglion-0.1.13-ubuntu-x64.tar.gz). Extract and run `./install.sh`. |
+| Ubuntu x64 | [0.1.13 tarball](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.13-binary-preview/Ganglion-0.1.13-ubuntu-x64-trainer.tar.gz). Includes the LoRA Trainer. Extract and run `./install.sh`. |
 | macOS Apple Silicon | [0.1.13 build 26 Monitor ZIP](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.13-binary-preview/Ganglion-Monitor-0.1.13-build26-arm64.zip) (not notarized) |
 
-[SHA-256 checksums](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.13-binary-preview/SHA256SUMS)
+[SHA-256 checksums](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.13-binary-preview/SHA256SUMS-with-trainer)
 
 ## Features
 
