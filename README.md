@@ -12,11 +12,11 @@ Ganglion also lets you train LoRA adapters to fine-tune open-weight models on yo
 
 If you’re reading this, you’ve been invited to help shape Ganglion. Your work with LoRA adapters or your experience building in AI can help us decide what to build next. Thank you for taking a look.
 
-Ganglion is in a private **binary preview**. The full project source is not included. We’re looking for feedback on setup and everyday use, and we plan to publish the source after licensing and cross-platform verification are complete. [Download the preview for your operating system](https://github.com/peterjohannmedina/Ganglion/releases/tag/v0.1.13-binary-preview), install Ganglion, and try it with your local model and inference engine. Then [open an issue](https://github.com/peterjohannmedina/Ganglion/issues/new) with your OS, Ganglion build, what you tried, and what worked or got in the way. If setup stops you before you can run inference, tell us where you got stuck.
+Ganglion is in a public **binary preview**. The full project source is not included. We’re looking for feedback on setup and everyday use, and we plan to publish the source after licensing and cross-platform verification are complete. [Download the preview for your operating system](https://github.com/peterjohannmedina/Ganglion/releases/tag/v0.1.13-binary-preview), install Ganglion, and try it with your local model and inference engine. Then [open an issue](https://github.com/peterjohannmedina/Ganglion/issues/new) with your OS, Ganglion build, what you tried, and what worked or got in the way. If setup stops you before you can run inference, tell us where you got stuck.
 
 ## Release status
 
-This private [binary preview](https://github.com/peterjohannmedina/Ganglion/tree/release/binary-preview) contains earlier platform test builds, not builds of the unified source candidate.
+This public [binary preview](https://github.com/peterjohannmedina/Ganglion/tree/release/binary-preview) contains earlier platform test builds, not builds of the unified source candidate.
 
 | Platform | Download |
 | --- | --- |
@@ -59,4 +59,4 @@ Watch inference as it happens. See when an engine is processing the prompt or ge
 
 ## Project and licenses
 
-Project licensing is pending confirmation. Existing third-party notices and attributions are preserved; this private snapshot is not a public release.
+[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) is the chosen license for the planned release of Ganglion's first-party source code. This repository currently hosts a public binary preview, not the official source release. This notice does not change the terms of the existing preview installers or of any third-party components. Existing third-party notices and attributions still apply.
