@@ -12,7 +12,7 @@ Ganglion also lets you train LoRA adapters to fine-tune open-weight models on yo
 
 If you’re reading this, you’ve been invited to help shape Ganglion. Your work with LoRA adapters or your experience building in AI can help us decide what to build next. Thank you for taking a look.
 
-Ganglion is in a public **binary preview**. The full project source is not included. We’re looking for feedback on setup and everyday use, and we plan to publish the source after licensing and cross-platform verification are complete. [Download the preview for your operating system](https://github.com/peterjohannmedina/Ganglion/releases/tag/v0.1.13-binary-preview), install Ganglion, and try it with your local model and inference engine. Then [open an issue](https://github.com/peterjohannmedina/Ganglion/issues/new) with your OS, Ganglion build, what you tried, and what worked or got in the way. If setup stops you before you can run inference, tell us where you got stuck.
+Ganglion is in a public **binary preview**. The full project source is not included. We’re looking for feedback on setup and everyday use, and we plan to publish the source after licensing and cross-platform verification are complete. [Download the preview for your operating system](https://github.com/peterjohannmedina/Ganglion/releases/tag/v0.1.14-binary-preview), install Ganglion, and try it with your local model and inference engine. Then [open an issue](https://github.com/peterjohannmedina/Ganglion/issues/new) with your OS, Ganglion build, what you tried, and what worked or got in the way. If setup stops you before you can run inference, tell us where you got stuck.
 
 ## Release status
 
@@ -20,11 +20,11 @@ This public [binary preview](https://github.com/peterjohannmedina/Ganglion/tree/
 
 | Platform | Download |
 | --- | --- |
-| Windows x64 | [0.1.13 MSI](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.13-binary-preview/Ganglion-0.1.13-win-x64.msi) |
-| Ubuntu x64 | [0.1.13 tarball](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.13-binary-preview/Ganglion-0.1.13-ubuntu-x64-trainer.tar.gz). Includes the LoRA Trainer. Extract and run `./install.sh`. |
-| macOS Apple Silicon | [0.1.13 build 28 Monitor ZIP](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.13-binary-preview/Ganglion-Monitor-0.1.13-build28-arm64.zip) (not notarized) |
+| Windows x64 | [0.1.14 MSI](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.14-binary-preview/Ganglion-0.1.14-win-x64.msi) |
+| Ubuntu x64 | [0.1.14 tarball](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.14-binary-preview/Ganglion-0.1.14-ubuntu-x64-trainer.tar.gz). Includes the LoRA Trainer. Extract and run `./install.sh`. |
+| macOS Apple Silicon | [0.1.14 build 46 Monitor ZIP](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.14-binary-preview/Ganglion-Monitor-0.1.14-build46-arm64.zip) (not notarized) |
 
-[SHA-256 checksums](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.13-binary-preview/SHA256SUMS-build28)
+[SHA-256 checksums](https://github.com/peterjohannmedina/Ganglion/releases/download/v0.1.14-binary-preview/SHA256SUMS) · [0.1.13 rollback downloads](https://github.com/peterjohannmedina/Ganglion/releases/tag/v0.1.13-binary-preview)
 
 Upgrading from Mac build 26? Quit the old Monitor and move `Ganglion Monitor Avalonia.app` out of Applications before copying in `Ganglion Monitor.app`. Keep the old app for rollback and pin the new app to the Dock if needed.
 
